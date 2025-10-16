@@ -1,0 +1,16 @@
+{
+	"parent": "item/handheld",
+	"textures": {"layer0": "soulboundarmory:item/soulbound_axe/0"},
+	"overrides": [
+		{
+			"predicate": {"soulboundarmory:animating": 1},
+			"model": "soulboundarmory:item/soulbound_axe/animation"
+		}, {
+			"predicate": {"soulboundarmory:level": 50},
+			"model": "soulboundarmory:item/soulbound_axe/50"
+		}, {
+			"predicate": {"soulboundarmory:level": 100},
+			"model": "soulboundarmory:item/soulbound_axe/100"
+		}
+	]
+}
